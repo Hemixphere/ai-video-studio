@@ -1,3 +1,5 @@
+﻿![AI Video Studio Preview](./ai_video_studio_preview.jpg)
+
 # AI Video Studio & Multi-Modal Scientific Media Pipeline
 
 An automated programmatic media pipeline (**Python, Whisper, Remotion, FFmpeg**) converting scientific manuscripts and lecture notes into **1080x1920 60fps** kinetic typography reels with frame-accurate word-level timestamping and neural voice synthesis.
@@ -12,3 +14,4 @@ An automated programmatic media pipeline (**Python, Whisper, Remotion, FFmpeg**)
 - **Languages & Frameworks:** Python, TypeScript (Remotion)
 - **AI / Audio:** OpenAI Whisper, Neural TTS
 - **Media Processing:** FFmpeg
+
